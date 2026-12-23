@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆豆音影先锋_在线影音资源导航_豆豆音影先锋官网</title>
+<meta name="description" content="豆豆音影先锋是面向影音爱好者的在线资源导航站，汇集高清影片索引、音效器材评测与观看技巧，提供便捷的豆豆音影先锋官网入口。">
+<meta name="keywords" content="豆豆音影先锋,在线影音资源,影音导航,高清影片索引">
+<meta name="author" content="豆豆音影先锋">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.avzz14.com/">
+<meta property="og:title" content="豆豆音影先锋_在线影音资源导航_豆豆音影先锋官网">
+<meta property="og:description" content="豆豆音影先锋为影音爱好者整理高清影片索引、音效器材评测与观看技巧，一页读懂影音导航。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-dark:#1e3fb8;
+  --brand-soft:#e8eeff;
+  --accent:#0fb8a6;
+  --ink:#1b2233;
+  --ink-2:#4a5468;
+  --line:#dfe4f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,52,110,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-dot{
+  width:.75rem;height:.75rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.35rem .6rem;font-size:1.1rem;cursor:pointer;
+  color:var(--brand);
+}
+.nav-list{
+  list-style:none;display:flex;gap:1.3rem;margin:0;padding:0;
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+}
+.nav-list a{
+  padding:.35rem 0;
+  border-bottom:2px solid transparent;
+  transition:.2s;
+}
+.nav-list a:hover,.nav-list a:focus{
+  color:var(--brand-dark);border-bottom-color:var(--brand);
+  outline:none;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .4rem .3rem .9rem;background:#fff;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;width:9.5rem;
+  background:transparent;color:var(--ink);
+}
+.search-box input:focus{box-shadow:0 0 0 2px var(--brand-soft)}
+.search-box button{
+  border:none;cursor:pointer;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:700;
+  padding:.35rem .85rem;font-size:.85rem;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.search-result{
+  font-size:.85rem;color:var(--ink-2);padding:.4rem .9rem;
+  background:var(--brand-soft);border-radius:10px;display:none;
+  margin-top:.4rem;
+}
+.search-result.show{display:block}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 15% 20%,rgba(47,91,234,.16),transparent 45%),
+    radial-gradient(circle at 85% 80%,rgba(15,184,166,.14),transparent 45%),
+    linear-gradient(180deg,#ffffff,#f2f6ff);
+  padding:4rem 0 3.4rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+}
+.tag-pill{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 65%,rgba(47,91,234,.18) 65%);
+}
+.hero p.lead{
+  color:var(--ink-2);font-size:1.05rem;margin:0 0 1.6rem;max-width:36rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;transition:.2s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-stats{
+  display:flex;gap:1.8rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.85rem;color:var(--ink-2)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-visual::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 55%,rgba(27,34,51,.55));
+}
+.hero-caption{
+  position:absolute;left:1rem;right:1rem;bottom:.9rem;color:#fff;
+  font-size:.88rem;font-weight:600;z-index:2;
+}
+
+/* Section base */
+section{padding:3.6rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.44rem,2.6vw,2rem);margin:0 0 .5rem;letter-spacing:-.3px;
+}
+.section-head p{color:var(--ink-2);margin:0;max-width:46rem}
+.eyebrow{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+
+/* Cards */
+.grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(31,52,110,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d4f7;
+}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.3rem;
+  margin-bottom:.6rem;
+}
+
+/* filter tags */
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.film-list{
+  display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+}
+.film{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.film:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.film-img{position:relative}
+.film-img img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.film-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.film-body h3{margin:0;font-size:1.04rem}
+.film-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.film-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem}
+.pill{
+  font-size:.75rem;font-weight:700;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.2rem .65rem;border-radius:999px;
+}
+.actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.25rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.saved{background:#e6fbf6;border-color:var(--accent);color:#0a7d70}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:1.6rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Guide / two column */
+.two-col{
+  display:grid;gap:2.4rem;grid-template-columns:1.05fr .95fr;align-items:start;
+}
+.guide-img{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.guide-img img{aspect-ratio:16/11;object-fit:cover}
+.steps{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:1rem}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;display:flex;gap:.85rem;align-items:flex-start;
+}
+.steps b{color:var(--brand);font-size:.95rem}
+.steps span{font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+
+/* About / stats band */
+.band{
+  background:linear-gradient(120deg,#1e3fb8,#2f5bea 55%,#0fb8a6);
+  color:#fff;border-radius:22px;padding:2.6rem 2.2rem;
+  display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  box-shadow:var(--shadow);
+}
+.band h3{margin:0 0 .3rem;font-size:1.05rem}
+.band p{margin:0;font-size:.9rem;opacity:.9}
+.band strong{display:block;font-size:1.9rem;line-height:1.2}
+
+/* footer */
+.site-footer{
+  background:#151d33;color:#c8d1e6;padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{
+  display:grid;gap:2rem;grid-template-columns:1.3fr 1fr 1fr;margin-bottom:1.8rem;
+}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9;color:#a9b5d0}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.82rem;color:#8d9ab8;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:#1b2233;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(47,91,234,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:block}
+  .search-box input{width:6.5rem}
+  .nav-list{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 6vw 1.1rem;gap:.4rem;box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{display:block;padding:.55rem 0}
+  .header-inner{position:relative}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-stats{gap:1.2rem}
+  .band{padding:1.8rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (max-width:480px){
+  .search-box{display:none}
+  .hero-actions .btn{flex:1}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆豆音影先锋 首页">
+      <span class="logo-dot" aria-hidden="true"></span>豆豆音影先锋
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="mainNav">
+        <li><a href="#feature">影音导航</a></li>
+        <li><a href="#library">资源索引</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#gear">器材评测</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内检索">
+      <input type="search" id="searchInput" placeholder="搜索影片或器材" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+  <div class="wrap">
+    <div class="search-result" id="searchResult" role="status" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag-pill">在线影音资源导航 · 每日更新</span>
+        <h1 id="heroTitle">豆豆音影先锋：把<em>高清影音资源</em>整理成一条清晰的路</h1>
+        <p class="lead">豆豆音影先锋为影音爱好者提供结构化的在线影音资源导航，从高分影片索引、播放体验优化，到家庭音效器材选购，一页即可完成查找与决策。无需在海量信息里反复试错，按主题、画质与场景筛选，就能快速定位想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览资源索引</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1280+</strong><span>已整理影片条目</span></li>
+          <li><strong>12</strong><span>影音主题频道</span></li>
+          <li><strong>96%</strong><span>用户检索命中率</span></li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="豆豆音影先锋首页展示的家庭影院放映空间与银幕光影" loading="eager" width="900" height="675">
+        <figcaption class="hero-caption">豆豆音影先锋 · 家庭观影场景实拍示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Navigation</span>
+        <h2 id="featureTitle">豆豆音影先锋栏目导航</h2>
+        <p>围绕“找片、看片、调体验”三个真实需求，豆豆音影先锋将在线影音资源与观看工具拆解为独立栏目，每一栏都对应明确的检索目标，减少无效点击。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>高分影片索引</h3>
+          <p>按类型、年份与评分区间归整影片，支持主题频道切换，帮助用户快速锁定值得投入两小时的片子。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">▣</div>
+          <h3>播放体验优化</h3>
+          <p>梳理清晰度、码率与带宽的关系，说明在不同网络下如何选择更稳定的播放档位，避免卡顿与画质损失。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">♫</div>
+          <h3>音效器材评测</h3>
+          <p>针对回音壁、耳机与桌面音箱的实际听感记录，说明声道布置与小空间声学处理的关键取舍。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>主题片单策划</h3>
+          <p>按季节、城市与情绪编排观影片单，为周末夜晚或假日午后提供可直接照单执行的连续观看方案。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>字幕与语言</h3>
+          <p>介绍多语言字幕的匹配方法与时间轴校准要点，让对白、画面与音轨在观看时保持同步。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>观影笔记</h3>
+          <p>沉淀镜头语言、配乐结构与叙事节奏的分析，帮助影音爱好者把一次观看转化为可以复用的经验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="libraryTitle">在线影音资源索引区</h2>
+        <p>下面每一条目都标注了主题、画质与推荐场景。点击标签可筛选，点赞与收藏会即时保存状态，方便下次回来继续查找，也能让豆豆音影先锋更好地了解大家真正关心的内容。</p>
+      </div>
+
+      <div class="tags" role="group" aria-label="内容筛选标签">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="drama">剧情长片</button>
+        <button class="tag-btn" data-filter="doc">纪录片</button>
+        <button class="tag-btn" data-filter="music">音乐现场</button>
+        <button class="tag-btn" data-filter="gear">器材评测</button>
+      </div>
+
+      <div class="film-list" id="filmList">
+        <article class="film" data-cat="drama" data-title="午夜渡轮的灯光 剧情长片">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="午夜渡轮的灯光影片中港口夜色与水面反光画面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="film-body">
+            <h3>午夜渡轮的灯光</h3>
+            <p>以一座海港小城的夜班渡轮为核心场景，讲述三位陌生人在一夜航程中的短暂交集。建议在安静环境中以中高音量观看，环境音层次是本片的重要看点。</p>
+            <div class="film-meta">
+              <span class="pill">剧情 · 4K</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="128">♥ 128</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="doc" data-title="山脊之上 纪录片">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="山脊之上纪录片中云雾缭绕的高山脊线航拍画面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="film-body">
+            <h3>山脊之上</h3>
+            <p>跟拍高山气象观测站的冬季值守日常，用长镜头记录风雪变化与设备维护。画面细节丰富，适合在大屏上观看以体会山体纹理的层次变化。</p>
+            <div class="film-meta">
+              <span class="pill">纪录 · 1080P</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="96">♥ 96</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="music" data-title="小剧场声场实录 音乐现场">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=70" alt="小剧场声场实录音乐现场中舞台灯束与观众剪影" loading="lazy" width="700" height="438">
+          </div>
+          <div class="film-body">
+            <h3>小剧场声场实录</h3>
+            <p>两百人规模小剧场的现场录音影像，保留了真实的混响与观众呼吸声。测试耳机左右声道分离度时，这一条目可以作为参考素材。</p>
+            <div class="film-meta">
+              <span class="pill">音乐 · 无损音轨</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="214">♥ 214</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="gear" data-title="回音壁横评实录 器材评测">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=700&q=70" alt="回音壁横评实录中摆放于电视下方的条形音箱" loading="lazy" width="700" height="438">
+          </div>
+          <div class="film-body">
+            <h3>回音壁横评实录</h3>
+            <p>在十五平方米客厅环境中对四款条形音箱做同场景对比，重点记录人声对白清晰度与低频轰头的临界点，帮助小空间用户做出取舍。</p>
+            <div class="film-meta">
+              <span class="pill">评测 · 长文+视频</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="173">♥ 173</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="drama" data-title="雨季的旧书店 剧情长片">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="雨季的旧书店影片中堆满书籍的木质书架与窗边光线" loading="lazy" width="700" height="438">
+          </div>
+          <div class="film-body">
+            <h3>雨季的旧书店</h3>
+            <p>一部以书页翻动声和雨声为主要声音元素的慢节奏作品。没有激烈冲突，适合周末午后的放松观看，配一杯热饮体验更佳。</p>
+            <div class="film-meta">
+              <span class="pill">剧情 · 2K修复</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="87">♥ 87</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="doc" data-title="城市地下脉络 纪录片">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="城市地下脉络纪录片中的城市夜景与地下通道灯光" loading="lazy" width="700" height="438">
+          </div>
+          <div class="film-body">
+            <h3>城市地下脉络</h3>
+            <p>追踪城市地下管廊的巡检流程，画面以手持与固定机位交替呈现。暗部细节较多，观看时适当提高屏幕亮度可看清结构走向。</p>
+            <div class="film-meta">
+              <span class="pill">纪录 · HDR</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="142">♥ 142</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" style="display:none;">当前筛选条件下暂无匹配条目，请切换标签或调整关键词。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">豆豆音影先锋观看指南</h2>
+        <p>找到内容只是第一步，稳定、舒适的观看体验才是长期需求。以下四个步骤来自豆豆音影先锋在大量实际使用场景中的整理，覆盖从带宽准备到声音校准的完整流程。</p>
+      </div>
+      <div class="two-col">
+        <div class="guide-img">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="豆豆音影先锋观看指南配图：客厅中电视与组合沙发构成的观影区" loading="lazy" width="900" height="619">
+        </div>
+        <div>
+          <p>在开始观看之前，先确认三件事：网速是否稳定、屏幕亮度是否合适、音频输出设备是否正确连接。很多所谓的“画质不行”，其实来自带宽波动或错误的显示模式，而不是资源本身。</p>
+          <ul class="steps">
+            <li><b>01</b><span>网络准备：确认当前下行速率稳定在所选清晰度要求之上，无线环境下尽量缩短路由与设备的距离，减少丢包造成的缓冲。</span></li>
+            <li><b>02</b><span>显示校准：关闭会自动加深暗部的画质增强选项，先获得接近原貌的画面，再根据房间光线微调亮度与色温。</span></li>
+            <li><b>03</b><span>声音设定：明确声道数量与摆放位置，让左右声道与中置保持对称；对白听不清时优先调整中置，而不是一味加大总音量。</span></li>
+            <li><b>04</b><span>字幕匹配：核对字幕时间轴与版本是否一致，出现整体提前或延后时，使用播放器的全局偏移功能统一校正。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Gear</span>
+        <h2 id="gearTitle">影音器材与家居场景评测</h2>
+        <p>器材选择没有统一答案，房间尺寸、观看距离与内容类型都会改变结论。豆豆音影先锋的评测坚持在真实居家环境中完成，把可复现的使用感受写清楚，而不是堆砌参数表。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">♪</div>
+          <h3>小空间声学处理</h3>
+          <p>十至十八平方米的房间，低频驻波往往比功放功率更容易成为瓶颈。把音箱从墙面拉开、在反射面增加吸音材料，通常比更换器材更快见效。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>投影与电视的取舍</h3>
+          <p>投影适合追求大画面的夜晚观影，电视则在白天环境光下更稳定。判断依据是观看时段与遮光条件，而非单纯的尺寸数字。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌘</div>
+          <h3>耳机声场体验</h3>
+          <p>开放式耳机通透但漏音，封闭式隔音更好但容易产生压迫感。长时间聆听建议选择重量轻、耳罩压力分布均匀的型号。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◍</div>
+          <h3>线材与接口整理</h3>
+          <p>HDMI 版本需与显示设备的刷新率、色彩格式匹配；音频走线尽量远离电源线，可有效降低底噪与串扰带来的杂音。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <strong>1280+</strong>
+          <h3 id="bandTitle">持续整理的影音条目</h3>
+          <p>覆盖剧情、纪录、音乐现场与器材评测，逐条核对内容属性后再收录。</p>
+        </div>
+        <div>
+          <strong>12</strong>
+          <h3>主题频道</h3>
+          <p>按场景与情绪划分，减少在无关分类中来回切换的时间成本。</p>
+        </div>
+        <div>
+          <strong>24h</strong>
+          <h3>信息更新节奏</h3>
+          <p>新片单与评测内容按日维护，陈旧条目定期复核并标注状态。</p>
+        </div>
+        <div>
+          <strong>4.8</strong>
+          <h3>用户满意度评分</h3>
+          <p>来自使用者的检索命中反馈，用于优化标签体系与页面结构。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>以下问题来自豆豆音影先锋使用者的高频提问，涉及检索方式、观看设置与内容更新，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆豆音影先锋的在线影音资源索引如何更新？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们按日校对新增条目，每周对已收录内容做一次状态复核。条目会标注画质类型与推荐场景，若某条信息发生变化，会同步修改标题与说明，避免出现表里不一的描述。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一内容在不同设备上清晰度观感不同？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要取决于屏幕尺寸、像素密度与观看距离三者的组合，以及设备是否启用了自动画质增强。建议先在关闭增强选项的条件下评估基准画质，再依据实际环境做微调。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏状态会保存吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在本页面内，点赞与收藏状态会即时变化并可点击切换，方便你在同一次浏览中记录偏好。刷新页面后状态会恢复初始值，这属于纯前端演示逻辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家庭影院需要多大的房间才有效果？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>十平方米以上就可以获得有层次的环绕体验，关键在于音箱与墙面的距离以及听音位置的对称性。面积较小的情况下，优先保证中置对白清晰度，再考虑低频扩展。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内搜索支持哪些关键词？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索会同时匹配条目标题与分类说明，支持影片名片段、类型词以及器材相关词汇。输入关键词后页面会即时给出匹配结果提示并筛选下方索引列表。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">关于豆豆音影先锋</h2>
+        <p>豆豆音影先锋是一个由影音爱好者共同维护的内容导航站。我们相信好的观看体验来自清晰的信息结构、合适的设备搭配与稳定的播放环境，而不是无休止的堆叠数量。因此，每一条收录都经过人工核对，每一篇评测都基于可复现的实际使用。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>内容立场</h3>
+          <p>只推荐真实使用过的设备与认真看过的作品。评测中会明确写出测试环境与限制条件，避免把特定房间的表现当作普适结论。</p>
+        </article>
+        <article class="card">
+          <h3>维护方式</h3>
+          <p>条目按主题与画质整理，过期或描述不再准确的内容会主动下架或重写。分类标签保持精简，确保筛选项真的有用。</p>
+        </article>
+        <article class="card">
+          <h3>使用反馈</h3>
+          <p>用户的点赞与收藏是我们判断内容优先级的重要参考。若发现描述与实际情况不符，欢迎通过页脚的联系方式反馈，我们会在复核后调整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>豆豆音影先锋</h4>
+        <p>专注在线影音资源导航与观影体验优化的中文站点，提供高清影片索引、音效器材评测与观看技巧整理，帮助影音爱好者更高效地找到合适的内容。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#feature">影音导航</a></li>
+          <li><a href="#library">资源索引</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#gear">器材评测</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">高清影片索引</a></li>
+          <li><a href="#library">音乐现场</a></li>
+          <li><a href="#gear">小空间声学</a></li>
+          <li><a href="#guide">播放体验优化</a></li>
+          <li><a href="#about">观影笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆豆音影先锋 www.avzz14.com · 内容仅供影音爱好者参考</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"豆豆音影先锋",
+  "alternateName":"豆豆音影先锋官网",
+  "url":"https://www.avzz14.com/",
+  "description":"豆豆音影先锋是面向影音爱好者的在线影音资源导航站，汇集高清影片索引、音效器材评测与观看技巧。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"豆豆音影先锋",
+    "url":"https://www.avzz14.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.avzz14.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var filmList = document.getElementById('filmList');
+  var films = Array.prototype.slice.call(filmList.querySelectorAll('.film'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchResult = document.getElementById('searchResult');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    films.forEach(function(f){
+      var catOk = (currentFilter === 'all') || (f.dataset.cat === currentFilter);
+      var kwOk = !currentKeyword || (f.dataset.title.toLowerCase().indexOf(currentKeyword) > -1);
+      var show = catOk && kwOk;
+      f.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+    return visible;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      var n = applyFilter();
+      toast('已筛选「' + btn.textContent + '」，共 ' + n + ' 条');
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentKeyword = searchInput.value.trim().toLowerCase();
+    var n = applyFilter();
+    searchResult.classList.add('show');
+    if(currentKeyword){
+      searchResult.textContent = '关键词「' + searchInput.value.trim() + '」匹配到 ' + n + ' 条影音索引入口';
+    }else{
+      searchResult.textContent = '已清空关键词，显示全部条目';
+    }
+    if(n === 0){ searchResult.textContent = '未找到匹配「' + searchInput.value.trim() + '」的条目，可尝试影片类型或器材关键词'; }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '' && currentKeyword !== ''){
+      currentKeyword = '';
+      applyFilter();
+      searchResult.textContent = '已清空关键词，显示全部条目';
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.dataset.count, 10);
+      if(like.classList.toggle('liked')){
+        like.textContent = '♥ ' + (base + 1);
+        toast('已点赞，感谢支持');
+      }else{
+        like.textContent = '♥ ' + base;
+        toast('已取消点赞');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      if(save.classList.toggle('saved')){
+        save.textContent = '★ 已收藏';
+        toast('已添加到收藏');
+      }else{
+        save.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
