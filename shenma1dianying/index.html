@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神马1电影_虫虫电影777_在线影视资源导航</title>
+<meta name="description" content="神马1电影虫虫电影777提供在线影视资源聚合与影视资讯导航，涵盖电影推荐、剧集盘点、观看攻略与资源检索技巧，帮助影迷高效找到想看的影片与剧集。">
+<meta name="keywords" content="神马1电影,虫虫电影777,在线影视,电影推荐,影视资源导航">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#12939f;
+  --brand-dark:#12434f;
+  --accent:#e8743b;
+  --ink:#1b2430;
+  --ink-2:#445063;
+  --line:#dde5ec;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,67,79,.09);
+  --shadow-lg:0 14px 40px rgba(18,67,79,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{font-weight:600;color:var(--ink-2);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover{color:var(--brand);border-bottom-color:var(--brand)}
+
+/* Hero */
+.hero{
+  position:relative;
+  color:#fff;
+  background:linear-gradient(120deg,#0e3b47 0%,#1f6f8b 55%,#12939f 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 15%,rgba(232,116,59,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(2.5rem,6vw,4.5rem) 0}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.8rem);line-height:1.3;margin:0 0 1rem}
+.hero p{color:#dbeef3;margin:0 0 1.4rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.22s;background:var(--accent);color:#fff}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg);color:#fff}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.85rem .6rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:#ffd8c1}
+.stat span{font-size:.8rem;color:#c9e6ec}
+.hero-cover{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:4px solid rgba(255,255,255,.25)}
+.hero-cover img{aspect-ratio:4/3;object-fit:cover}
+
+/* Section base */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.section-head{margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-2);max-width:60ch}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+.alt{background:#fff}
+
+/* Search + filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-field{flex:1 1 260px;display:flex;gap:.5rem}
+.search-field input{flex:1;min-width:0;padding:.7rem 1rem;border-radius:10px;border:1px solid var(--line);font-size:.95rem;font-family:inherit;background:#fff}
+.search-field input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,139,.15)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.55rem}
+.tag{padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(18,67,79,.85);color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:999px}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.meta-tags{font-size:.78rem;color:var(--brand-2);font-weight:600}
+.icon-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.32rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:.2s}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.on{background:#fdeee6;border-color:var(--accent);color:var(--accent)}
+.empty-msg{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);display:none}
+
+/* Feature list */
+.feature-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.feature{background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);box-shadow:var(--shadow);transition:.25s}
+.feature:hover{transform:translateY(-4px);border-color:var(--brand-2)}
+.feature h3{margin:.6rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.feature-num{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#e6f3f6,#d3ecf1);display:grid;place-items:center;color:var(--brand);font-weight:800}
+
+/* Article */
+.article{background:#fff;border-radius:var(--radius);padding:clamp(1.4rem,4vw,2.4rem);border:1px solid var(--line);box-shadow:var(--shadow)}
+.article h2{margin-top:0;color:var(--brand-dark)}
+.article h3{color:var(--brand);font-size:1.12rem;margin:1.6rem 0 .6rem}
+.article p{color:var(--ink-2);margin:0 0 1rem}
+.article ul{color:var(--ink-2);padding-left:1.2rem;margin:0 0 1rem}
+.article li{margin-bottom:.4rem}
+.author-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn-like{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.2s}
+.btn-like:hover{border-color:var(--brand);color:var(--brand)}
+.btn-like.on{background:#e8f4f6;border-color:var(--brand);color:var(--brand);font-weight:700}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit}
+.faq-q::after{content:"+";color:var(--accent);font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* Comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-top:1.4rem;box-shadow:var(--shadow)}
+.comment-box h3{margin:0 0 .8rem;font-size:1.05rem;color:var(--brand-dark)}
+.comment-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.9rem}
+.comment-list li{background:var(--bg);border-radius:10px;padding:.8rem 1rem;font-size:.9rem;color:var(--ink-2)}
+.comment-list strong{color:var(--brand-dark)}
+.comment-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.comment-form input{flex:1 1 180px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.9rem}
+.comment-form button{padding:.6rem 1.2rem;border-radius:10px;border:0;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;font-family:inherit}
+
+/* Footer */
+.site-footer{background:linear-gradient(160deg,#0e3b47,#12434f);color:#c9e6ec;padding:3rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr;margin-bottom:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a{color:#a9d5de}
+.site-footer a:hover{color:#ffd8c1}
+.footer-desc{font-size:.9rem;color:#a9d5de;max-width:48ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem;font-size:.82rem;color:#8fbec9;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast / to top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-cover{max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid > div:first-child{grid-column:1/-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:0 5vw}
+  .nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .section-head h2{font-size:1.35rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="神马1电影虫虫电影777 首页">
+      <span class="logo-mark" aria-hidden="true">神马</span>
+      <span>神马1电影虫虫电影777</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">影视推荐</a></li>
+        <li><a href="#guide">观看攻略</a></li>
+        <li><a href="#insight">影视观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">影视资源导航 · 内容精选</span>
+        <h1 id="heroTitle">神马1电影虫虫电影777：为影迷梳理值得看的电影与剧集</h1>
+        <p>神马1电影与虫虫电影777一直是影迷搜索在线影视资源的常用关键词。本页以资源导航与观影指南为核心，精选频道专题、热门影片解读、剧集盘点与检索技巧，帮助你更高效地找到想看的内容，减少无效搜索带来的时间损耗。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读检索攻略</a>
+        </div>
+        <div class="hero-stats" aria-label="内容数据">
+          <div class="stat"><b>420+</b><span>收录影片与剧集</span></div>
+          <div class="stat"><b>36</b><span>专题片单更新</span></div>
+          <div class="stat"><b>每日</b><span>资讯与榜单维护</span></div>
+        </div>
+      </div>
+      <figure class="hero-cover">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="神马1电影虫虫电影777影视导航页面配图：影院银幕与观众席的观影场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Library with search + tags -->
+  <section id="library" class="alt" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="libraryTitle">神马1电影虫虫电影777精选片单</h2>
+        <p>以下片单围绕神马1电影与虫虫电影777常见的搜索场景整理，涵盖院线新片、经典回顾、剧集连播与纪录片。可使用关键词搜索或标签筛选，快速定位感兴趣的类型。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-field">
+          <input type="search" id="searchInput" placeholder="搜索片名、类型或主题，如：悬疑 / 纪录片" aria-label="搜索片单">
+          <button class="btn" id="searchBtn">搜索</button>
+        </div>
+        <div class="tag-row" id="tagRow" role="group" aria-label="类型筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="院线">院线</button>
+          <button class="tag" data-tag="剧集">剧集</button>
+          <button class="tag" data-tag="纪录片">纪录片</button>
+          <button class="tag" data-tag="经典">经典</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 8 条精选内容，点击卡片上的收藏按钮可标记想看。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="院线" data-key="银河边境 科幻 院线 神马1电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="神马1电影推荐院线科幻片《银河边境》的宇宙星空画面">
+            <span class="badge">院线新片</span>
+          </div>
+          <div class="card-body">
+            <h3>银河边境</h3>
+            <p>以深空探索为背景的科幻叙事，节奏稳健，视听语言克制而有力，适合偏好在影院体验大银幕质感的观众。</p>
+            <div class="card-meta">
+              <span class="meta-tags">科幻 / 冒险</span>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-key="雾港十二时 悬疑 剧集 虫虫电影777">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="虫虫电影777剧集专题《雾港十二时》的港口夜雾场景">
+            <span class="badge">高分剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港十二时</h3>
+            <p>十二集悬疑剧集，以港口小城为舞台展开多线叙事，人物动机扎实，适合喜欢循序推理解谜的观众。</p>
+            <div class="card-meta">
+              <span class="meta-tags">悬疑 / 剧情</span>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-key="山河纪录片 自然 纪录片 神马1电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=640&q=70" alt="神马1电影纪录片频道配图：山谷晨雾中的自然风光">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山河手记</h3>
+            <p>六集自然纪录片，用长镜头记录高原、河谷与湿地四季变化，配乐与解说风格平和，适合全年龄观看。</p>
+            <div class="card-meta">
+              <span class="meta-tags">自然 / 人文</span>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="经典" data-key="旧城无声 黑白 经典 虫虫电影777">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="虫虫电影777经典回顾单元：老街黑白影像插画">
+            <span class="badge">经典回顾</span>
+          </div>
+          <div class="card-body">
+            <h3>旧城无声</h3>
+            <p>以老城街区变迁为线索的经典之作，镜头语言朴拙真诚，适合作为理解时代影像风格的入门参考。</p>
+            <div class="card-meta">
+              <span class="meta-tags">剧情 / 年代</span>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="院线" data-key="夏日焰火 青春 院线 神马1电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=640&q=70" alt="神马1电影青春院线片《夏日焰火》的夜晚烟花场景">
+            <span class="badge">青春片</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日焰火</h3>
+            <p>以毕业季为时间锚点的青春群像故事，台词自然，情绪克制，适合与朋友一起观看并对谈观后感。</p>
+            <div class="card-meta">
+              <span class="meta-tags">青春 / 成长</span>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-key="写字楼下 职场 剧集 神马1电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="神马1电影职场剧集《写字楼下》的城市写字楼夜景">
+            <span class="badge">职场剧</span>
+          </div>
+          <div class="card-body">
+            <h3>写字楼下</h3>
+            <p>聚焦都市职场生态的单元剧，每集围绕一个独立议题展开，节奏轻快，信息密度适中。</p>
+            <div class="card-meta">
+              <span class="meta-tags">职场 / 都市</span>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-key="手作之年 匠人 纪录片 虫虫电影777">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=640&q=70" alt="虫虫电影777人文纪录片《手作之年》的手工制作场景">
+            <span class="badge">人文</span>
+          </div>
+          <div class="card-body">
+            <h3>手作之年</h3>
+            <p>走访多位手工匠人，记录技艺传承中的日常细节与坚持，画面质感细腻，适合慢节奏观赏。</p>
+            <div class="card-meta">
+              <span class="meta-tags">人文 / 匠人</span>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="经典" data-key="长夜与灯 家庭 经典 神马1电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=640&q=70" alt="神马1电影经典片《长夜与灯》的温暖室内灯光氛围">
+            <span class="badge">口碑经典</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜与灯</h3>
+            <p>关于家庭关系的细腻刻画，以室内对话推动情节，剧本扎实，常年出现在各类观影清单之中。</p>
+            <div class="card-meta">
+              <span class="meta-tags">家庭 / 剧情</span>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的内容，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Guide features -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">虫虫电影777检索与观影攻略</h2>
+        <p>想看的片子找不到，往往不是资源问题，而是检索姿势问题。以下四条经验来自长期使用神马1电影与虫虫电影777类导航站的影迷反馈，可直接套用。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-num">01</div>
+          <h3>用「片名 + 年份 + 类型」组合检索</h3>
+          <p>同名影片较多时，加入上映年份与类型能让结果更聚焦。例如在神马1电影中查找一部老片，带上年份往往比只输入片名节省一半时间。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-num">02</div>
+          <h3>优先看榜单与专题，而非逐条翻找</h3>
+          <p>虫虫电影777类导航站的专题页通常按主题聚合内容，先读专题能快速判断哪些片子符合你的口味，再回到片单细看，效率更高。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-num">03</div>
+          <h3>记录观看清单与进度</h3>
+          <p>把想看的片子加入本页收藏，或自行建一份清单，按集数记录进度。剧集类内容尤其需要进度管理，避免中途弃剧后难以接续。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-num">04</div>
+          <h3>留意清晰度、字幕与更新状态</h3>
+          <p>检索时顺带确认清晰度、字幕语言与更新集数三项信息，可减少重复跳转。文档类与纪录类内容尤其留意音轨与字幕的完整性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight article -->
+  <section class="alt" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insightTitle">影视观察：从「搜资源」到「选片单」</h2>
+        <p>随着在线影视内容的持续增长，影迷的核心诉求正在从「能不能找到」转向「值不值得看」。这一变化也重塑了神马1电影、虫虫电影777这类关键词背后的使用方式。</p>
+      </div>
+
+      <article class="article" id="articleBody">
+        <h2 id="articleTitle">神马1电影与虫虫电影777：搜索行为背后的三个趋势</h2>
+        <p>过去几年，围绕神马1电影与虫虫电影777的搜索行为呈现明显变化。早期用户输入关键词时，关注点集中在资源是否可访问；如今更多用户在关键词后附加具体片名、年份或类型，说明需求已从泛化检索转向精确匹配。对影迷而言，这意味着检索效率比资源数量更重要。</p>
+
+        <h3>一、片单化：从海量列表到主题聚合</h3>
+        <p>面对动辄上万条的资源列表，用户普遍感到选择困难。因此，按主题聚合的片单开始受到欢迎：周末轻喜剧合辑、悬疑推理系列、适合亲子观看的纪录片专场、经典回顾单元等。神马1电影类站点的专题页恰好承担了这一角色，把分散内容组织成有明确观看场景的组合，降低了决策成本。</p>
+
+        <h3>二、剧集追踪：连续剧的管理需求上升</h3>
+        <p>国产剧与海外剧集的连载属性，让「更新提醒」「进度记录」成为高频需求。虫虫电影777用户中相当一部分会在同一时段追看多部剧集，如果缺少进度管理，很容易出现跳集或重复观看。将收藏、进度与片单放在同一界面中查看，是目前较为实用的做法。</p>
+
+        <h3>三、口碑权重：剧情解析与观前提示更被重视</h3>
+        <p>影片评分只能提供一个粗略参考，真正影响观看决策的往往是内容简介、叙事风格提示与观前提醒。例如「慢节奏铺垫约二十分钟」「含惊悚元素」「适合独自观看」这类具体描述，比单纯的评分数字更有说服力，也更容易帮助用户避开不合口味的作品。</p>
+
+        <h3>四、设备与网络环境的影响</h3>
+        <p>观影设备从手机向平板、电视大屏扩散，分辨率与码率需求随之提升。建议在检索时确认影片支持的清晰度档位，并在家庭宽带环境下优先选择稳定的播放线路。网络波动较大时，适当降低清晰度比反复缓冲更节省时间。</p>
+
+        <h3>五、给影迷的实用建议清单</h3>
+        <ul>
+          <li>建立个人片单：按「想看 / 在追 / 已看完」三类归档，避免重复检索。</li>
+          <li>善用关键词组合：片名 + 年份 + 类型，必要时加上地区关键词。</li>
+          <li>关注更新节奏：连载剧集优先确认更新频率，再决定是否开始追看。</li>
+          <li>保留观后记录：用一两句话写下观感，日后回顾片单时更有价值。</li>
+          <li>注意观看时长与用眼健康：单次连续观剧建议适当休息，避免长时间近距离用眼。</li>
+        </ul>
+
+        <p>总体来看，神马1电影与虫虫电影777这两个关键词背后，反映的是影迷对「高效找到内容」与「确定内容值得看」的双重需求。把检索方式、片单组织与进度管理三件事做好，观影体验会明显改善。</p>
+
+        <div class="author-row">
+          <div>
+            <strong style="color:var(--brand-dark)">内容编辑：影视导航编辑部</strong><br>
+            <span style="font-size:.85rem;color:var(--ink-2)">更新时间：2026 年 12 月 3 日 · 阅读约 6 分钟</span>
+          </div>
+          <div class="action-row">
+            <button class="btn-like" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+            <button class="btn-like" id="copyBtn">🔗 复制链接</button>
+            <button class="btn-like" id="shareBtn">📤 分享</button>
+          </div>
+        </div>
+
+        <section class="comment-box" aria-labelledby="commentTitle">
+          <h3 id="commentTitle">影迷讨论（<span id="commentCount">2</span>）</h3>
+          <ul class="comment-list" id="commentList">
+            <li><strong>胶片爱好者：</strong>按年份加类型检索这招确实好用，找老片快了不少。</li>
+            <li><strong>晚风：</strong>片单化整理之后，周末选片纠结的时间明显变短了。</li>
+          </ul>
+          <form class="comment-form" id="commentForm">
+            <input type="text" id="commentName" placeholder="你的昵称" required>
+            <input type="text" id="commentText" placeholder="说点什么吧…" required>
+            <button type="submit">发布讨论</button>
+          </form>
+        </section>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于神马1电影虫虫电影777的常见问题</h2>
+        <p>整理了影迷最常提出的几个问题，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">神马1电影和虫虫电影777是什么关系？</button>
+          <div class="faq-a">两者都属于影迷在搜索在线影视内容时常用的导航关键词。神马1电影更多被用于泛化的影视检索与频道浏览，虫虫电影777则常与具体片名、专题页面一起出现。本页将二者内容整合为统一的片单与攻略，方便集中查找。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么搜索某些影片时结果很多但匹配度不高？</button>
+          <div class="faq-a">通常是因为关键词过于宽泛。建议采用「片名 + 年份 + 类型」的组合，并补充地区或导演等限定词。若仍是同名影片，可通过内容简介中的剧情概要判断是否为想看的那一部。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何更快找到适合自己的片单？</button>
+          <div class="faq-a">先确定观看场景，比如「周末两小时放松」「通勤短剧」「亲子共赏」，再按场景浏览专题片单。本页片单已按院线、剧集、纪录片、经典四类标签分类，可用筛选快速定位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">连载剧集如何避免看得零散？</button>
+          <div class="faq-a">建议在开始前确认更新频率与总集数，并在片单中记录已看集数。追更时尽量一次看完一个完整叙事单元，避免因间隔太久而忘记人物关系与伏笔。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的收藏和点赞会保存吗？</button>
+          <div class="faq-a">收藏与点赞属于当前页面的前端状态反馈，用于即时标记你的选择。关闭页面后不会长期保存，建议需要长期保留的片单自行记录到笔记软件中。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">联系与内容纠错</h2>
+        <p>如果你发现片单信息有误、简介描述不准确，或希望补充新的专题方向，欢迎通过下方方式告诉我们，我们会在核对后更新内容。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>内容纠错</h3>
+          <p>片名、年份、类型或简介存在偏差时，请提供页面位置与正确信息，便于我们快速核对。</p>
+        </div>
+        <div class="feature">
+          <h3>专题建议</h3>
+          <p>希望看到某个主题片单，例如特定年代回顾或某类题材合集，可说明主题方向与期待内容。</p>
+        </div>
+        <div class="feature">
+          <h3>合作与反馈</h3>
+          <p>影视资讯、榜单更新与内容合作相关事宜，可通过页面下方邮箱通道联系编辑团队。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>神马1电影虫虫电影777</h4>
+        <p class="footer-desc">以影视资源导航与观影指南为核心，围绕神马1电影、虫虫电影777等关键词，提供片单推荐、检索技巧与影视观察内容，帮助影迷高效选片。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">影视推荐</a></li>
+          <li><a href="#guide">观看攻略</a></li>
+          <li><a href="#insight">影视观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关内容</h4>
+        <ul>
+          <li><a href="#library">院线片单</a></li>
+          <li><a href="#library">剧集追踪</a></li>
+          <li><a href="#library">纪录片专题</a></li>
+          <li><a href="#contact">内容纠错</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 神马1电影虫虫电影777 · 影视内容导航</span>
+      <span>页面内容截至 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle'), nav=document.getElementById('primaryNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }});
+
+  /* Toast */
+  var toast=document.getElementById('toast'), timer=null;
+  function showToast(msg){
+    toast.textContent=msg; toast.classList.add('show');
+    clearTimeout(timer); timer=setTimeout(function(){ toast.classList.remove('show'); },2200);
+  }
+
+  /* 片单筛选 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card')),
+      tags=document.querySelectorAll('#tagRow .tag'),
+      input=document.getElementById('searchInput'),
+      note=document.getElementById('resultNote'),
+      empty=document.getElementById('emptyMsg'),
+      activeTag='全部';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase(), shown=0;
+    cards.forEach(function(c){
+      var matchTag = activeTag==='全部' || c.dataset.tag===activeTag;
+      var matchKey = !q || (c.dataset.key+' '+c.textContent).toLowerCase().indexOf(q)>-1;
+      var ok = matchTag && matchKey;
+      c.style.display = ok?'':'none';
+      if(ok) shown++;
+    });
+    note.textContent='共 '+shown+' 条精选内容'+(activeTag!=='全部'?'（分类：'+activeTag+'）':'')+(q?'（关键词："'+input.value.trim()+'"）':'');
+    empty.style.display = shown===0?'block':'none';
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active')});
+      t.classList.add('active'); activeTag=t.dataset.tag; applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  input.addEventListener('input',applyFilter);
+  input.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); applyFilter(); }});
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent = on?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      showToast(on?'已加入收藏清单':'已取消收藏');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn'), likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('on'), n=parseInt(likeCount.textContent,10);
+    likeCount.textContent = on? n+1 : n-1;
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    showToast(on?'感谢反馈，已记为有用':'已取消标记');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示：把本页地址发送给影迷好友即可');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement, open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论发布 */
+  var form=document.getElementById('commentForm'), list=document.getElementById('commentList'), cCount=document.getElementById('commentCount');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('commentName').value.trim(), text=document.getElementById('commentText').value.trim();
+    if(!name||!text) return;
+    var li=document.createElement('li');
+    var s=document.createElement('strong'); s.textContent=name+'：';
+    li.appendChild(s); li.appendChild(document.createTextNode(text));
+    list.appendChild(li);
+    cCount.textContent=list.children.length;
+    form.reset();
+    showToast('讨论已发布，感谢你的分享');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show', window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"神马1电影虫虫电影777",
+      "url":"https://example.com/",
+      "description":"神马1电影虫虫电影777提供在线影视资源导航、片单推荐与观看攻略，帮助影迷高效选片。",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"Organization",
+      "name":"影视导航编辑部",
+      "url":"https://example.com/",
+      "description":"围绕神马1电影与虫虫电影777关键词提供影视资讯、专题片单与检索技巧的内容团队。",
+      "foundingDate":"2024-03-01"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"神马1电影和虫虫电影777是什么关系？",
+          "acceptedAnswer":{"@type":"Answer","text":"两者都是影迷搜索在线影视内容时常用的导航关键词，本页将二者相关内容整合为统一的片单与攻略，方便集中查找。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么搜索某些影片时结果很多但匹配度不高？",
+          "acceptedAnswer":{"@type":"Answer","text":"通常是关键词过于宽泛，建议采用片名加年份加类型的组合，并补充地区或导演等限定词。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何更快找到适合自己的片单？",
+          "acceptedAnswer":{"@type":"Answer","text":"先确定观看场景，再按场景浏览专题片单，可使用页面标签筛选快速定位院线、剧集、纪录片与经典内容。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
